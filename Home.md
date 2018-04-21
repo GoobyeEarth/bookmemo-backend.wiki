@@ -1,0 +1,3 @@
+ユーザーはデフォルトのまま使用するのはきついのでAPIのログインシステムをAPIとして提供する。
+
+https://qiita.com/xKxAxKx/items/60e8fb93d6bbeebcf065
